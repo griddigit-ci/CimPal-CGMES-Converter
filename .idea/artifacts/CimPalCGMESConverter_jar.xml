@@ -70,7 +70,7 @@
       <element id="extracted-dir" path="$MAVEN_REPOSITORY$/org/apache/jena/jena-shaded-guava/4.7.0/jena-shaded-guava-4.7.0.jar" path-in-jar="/" />
       <element id="extracted-dir" path="$MAVEN_REPOSITORY$/org/apache/jena/jena-iri/4.7.0/jena-iri-4.7.0.jar" path-in-jar="/" />
       <element id="dir-copy" path="$PROJECT_DIR$/src/main/resources" />
-      <element id="dir-copy" path="$PROJECT_DIR$/RDFSCGMESv3" />
+      <element id="dir-copy" path="$PROJECT_DIR$/src/main/resources/RDFSCGMESv3" />
     </root>
   </artifact>
 </component>

@@ -2043,7 +2043,7 @@ public class ModelManipulationFactory {
 
             String pathclass = ModelManipulationFactory.class.getProtectionDomain().getCodeSource().getLocation().toURI().getPath();
             File jarFile = new File(pathclass);
-            String jarDir = jarFile.getParentFile().getAbsolutePath();
+            String jarDir = jarFile.getAbsolutePath();
 
             EQ = new File(jarDir + "/RDFSCGMESv2.4/EquipmentProfileCoreOperationShortCircuitRDFSAugmented-v2_4_15-4Sep2020.rdf");
             FH = new File(jarDir + "/RDFSCGMESv2.4/FileHeader.rdf");
@@ -2078,6 +2078,8 @@ public class ModelManipulationFactory {
                     TP = new File(rdfsdir + "/TopologyProfileRDFSAugmented-v2_4_15-4Sep2020.rdf");
                 }
             }
+
+
             modelFiles.add(EQ);
             modelFiles.add(FH);
             modelFiles.add(EQBD);
@@ -2098,7 +2100,7 @@ public class ModelManipulationFactory {
 
             String pathclass = ModelManipulationFactory.class.getProtectionDomain().getCodeSource().getLocation().toURI().getPath();
             File jarFile = new File(pathclass);
-            String jarDir = jarFile.getParentFile().getAbsolutePath();
+            String jarDir = jarFile.getAbsolutePath();
 
             EQ = new File(jarDir + "/RDFSCGMESv3/IEC61970-600-2_CGMES_3_0_0_RDFS2020_EQ.rdf");
             FH = new File(jarDir + "/RDFSCGMESv3/FileHeader_RDFS2019.rdf");
@@ -2108,7 +2110,7 @@ public class ModelManipulationFactory {
             SSH = new File(jarDir + "/RDFSCGMESv3/IEC61970-600-2_CGMES_3_0_0_RDFS2020_SSH.rdf");
             SV = new File(jarDir + "/RDFSCGMESv3/IEC61970-600-2_CGMES_3_0_0_RDFS2020_SV.rdf");
             TP = new File(jarDir + "/RDFSCGMESv3/IEC61970-600-2_CGMES_3_0_0_RDFS2020_TP.rdf");
-
+/*
             if (!EQ.exists() && !FH.exists() && !EQBD.exists() && !OP.exists() && !SC.exists() && !SSH.exists() && !SV.exists() && !TP.exists()) {
                 Alert alert = new Alert(Alert.AlertType.WARNING);
                 alert.setContentText("RFS folder does not exist. Please select the folder with Select or cancel conversion.");
@@ -2135,6 +2137,7 @@ public class ModelManipulationFactory {
                     TP = new File(rdfsdir + "/IEC61970-600-2_CGMES_3_0_0_RDFS2020_TP.rdf");
                 }
             }
+ */
             modelFiles.add(EQ);
             modelFiles.add(FH);
             modelFiles.add(EQBD);
